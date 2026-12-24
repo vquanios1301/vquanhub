@@ -4145,7 +4145,7 @@ Main.CreatePage({Page_Name = "Info", Page_Title = "Info"}).CreateSection("Info")
 		end
 	end
 	if setclipboardRef then
-		setclipboardRef("https://discord.gg/Nnmzr26KhY")
+		setclipboardRef("https://discord.gg/nj9aQ8Avt")
 		M.tbl2.uiLibrary.CreateNoti({Title = "VQuan Hub", Desc = "Discord link copied successfully!", ShowTime = 5})
 	end
 	return
