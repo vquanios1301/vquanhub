@@ -3893,12 +3893,12 @@ Main = M.tbl2.uiLibrary.CreateMain({Title = "VQuan Hub", Desc = ": Blox Fruits"}
 M.TweenService = game:GetService("TweenService")
 M.tbl25 = {
 	["Logo Image"] = M.tbl2.uiLibrary.LogoImage,
-	["Title Text Color"] = Color3.fromRGB(170, 85, 255),
+	["Title Text Color"] = Color3.fromRGB(255, 80, 160),
 	["GUI Text Color"] = Color3.fromRGB(235, 235, 230),
 	["Text Color"] = Color3.fromRGB(235, 235, 230),
 	["Background 3 Color"] = Color3.fromRGB(48, 48, 56),
 	["Search Icon Color"] = Color3.fromRGB(240, 240, 230),
-	["Search Icon Highlight Color"] = Color3.fromRGB(255, 206, 27),
+	["Search Icon Highlight Color"] = Color3.fromRGB(255, 145, 195),
 	["Tween Animation 1 Speed"] = 0.25,
 }
 M.fn_1422 = function(arg107)
