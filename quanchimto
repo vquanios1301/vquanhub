@@ -25056,28 +25056,6 @@ end)
 if Settings["Kill Boss"] then
 	BossRuntime:RunIndependentLoop()
 end
-M.CreateSectionResult = Main.CreatePage({Page_Name = "Hop", Page_Title = "Hop"}).CreateSection("Hop Server Boss")
-M.CreateSectionResult.CreateButton({Title = "Open Script Hop Server"}, function()
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/vquanios1301/vquanhub/main/HopBoss.lua"))()
-	return
-end)
-M.CreateSectionResult.CreateButton({Title = "Copy Script Hop Server"}, function()
-	local setclipboardRef3 = setclipboard
-	if not setclipboardRef3 then
-		setclipboardRef3 = toclipboard
-		if not setclipboardRef3 then
-			setclipboardRef3 = Clipboard
-			if setclipboardRef3 then
-				setclipboardRef3 = Clipboard.set
-			end
-		end
-	end
-	if setclipboardRef3 then
-		setclipboardRef3("loadstring(game:HttpGet(\"https://raw.githubusercontent.com/vquanios1301/vquanhub/main/HopBoss.lua\"))()")
-		M.tbl2.uiLibrary.CreateNoti({Title = "VQuan Hub", Desc = "Copied successfully!", ShowTime = 5})
-	end
-	return
-end)
 print("[VQuan Hub] Loading 08_fruit_raids_dungeons.lua (53%)")
 DFRaidMain = Main.CreatePage({Page_Name = "Fruit and Raid, Dungeon", Page_Title = "Fruit and Raid and Dungeon Tab"})
 DevilFruitSection = DFRaidMain.CreateSection("Devil Fruit")
