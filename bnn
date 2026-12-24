@@ -12,7 +12,7 @@ local IndexUIColor = {
 	["Border Color"] = Color3.fromRGB(168, 128, 255),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Logo Image"] = "rbxassetid://139680899478857",
+	["Logo Image"] = "",
 	["Search Icon Color"] = Color3.fromRGB(255, 255, 255),
 	["Search Icon Highlight Color"] = Color3.fromRGB(229, 204, 255),
 	["GUI Text Color"] = Color3.fromRGB(230, 230, 230),
@@ -213,7 +213,7 @@ Library_Function.Gui.Parent = ParentGui
 Library_Function.NotiGui.Parent = ParentGui
 Library_Function.HideGui.Parent = ParentGui
 
-Library.LogoImage = cache.UIColor["Logo Image"]
+Library.LogoImage = ""
 local onff = Instance.new("TextButton", Library_Function.HideGui)
 onff.Name = "ToggleUI"
 onff.BorderSizePixel = 0
@@ -229,11 +229,24 @@ makeDraggable(onff,onff)
 
 local floatingLogo = Instance.new("ImageLabel", onff)
 floatingLogo.Name = "Logo"
-floatingLogo.Image = Library.LogoImage
-floatingLogo.BackgroundTransparency = 1
+floatingLogo.Image = ""
+floatingLogo.BackgroundTransparency = 0
+floatingLogo.BackgroundColor3 = Color3.fromRGB(105, 75, 210)
 floatingLogo.AnchorPoint = Vector2.new(0.5, 0.5)
 floatingLogo.Position = UDim2.fromScale(0.5, 0.5)
 floatingLogo.Size = UDim2.fromOffset(30, 30)
+local floatingLogoCorner = Instance.new("UICorner")
+floatingLogoCorner.CornerRadius = UDim.new(1, 0)
+floatingLogoCorner.Parent = floatingLogo
+local floatingLogoText = Instance.new("TextLabel")
+floatingLogoText.Name = "VQLogoText"
+floatingLogoText.Parent = floatingLogo
+floatingLogoText.BackgroundTransparency = 1
+floatingLogoText.Size = UDim2.fromScale(1, 1)
+floatingLogoText.Font = Enum.Font.GothamBlack
+floatingLogoText.Text = "VQ"
+floatingLogoText.TextColor3 = Color3.fromRGB(255, 255, 255)
+floatingLogoText.TextScaled = true
 
 Library.ToggleKey = Enum.KeyCode.LeftControl
 
@@ -320,8 +333,20 @@ local libCreateNoti = function(Setting)
 	Ruafimg.BackgroundTransparency = 1.000
 	Ruafimg.Position = UDim2.new(0, 5, 0, cache.T1 and 5 or 0)
 	Ruafimg.Size = UDim2.new(0, cache.T1 and 30 or 25, 0, cache.T1 and 15 or 25)
-	Ruafimg.Image = Library.LogoImage
+	Ruafimg.Image = ""
+	Ruafimg.BackgroundTransparency = 0
+	Ruafimg.BackgroundColor3 = Color3.fromRGB(105, 75, 210)
 	Ruafimg.ZIndex = 999999
+	local notiLogoText = Instance.new("TextLabel")
+	notiLogoText.Name = "VQLogoText"
+	notiLogoText.Parent = Ruafimg
+	notiLogoText.BackgroundTransparency = 1
+	notiLogoText.Size = UDim2.fromScale(1, 1)
+	notiLogoText.Font = Enum.Font.GothamBlack
+	notiLogoText.Text = "VQ"
+	notiLogoText.TextColor3 = Color3.fromRGB(255, 255, 255)
+	notiLogoText.TextScaled = true
+	notiLogoText.ZIndex = 1000000
 
 	RuafimgCorner.CornerRadius = UDim.new(1, 0)
 	RuafimgCorner.Name = "RuafimgCorner"
@@ -331,7 +356,7 @@ local libCreateNoti = function(Setting)
 	local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">Teddy Hub</font> "..cache.TitleNameNoti
+	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">VQ Hub</font> "..cache.TitleNameNoti
 
 	TextLabelNoti.Name = "TextLabelNoti"
 	TextLabelNoti.Parent = Topnoti
@@ -503,7 +528,7 @@ function Library.CreateMain(Setting)
 	local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-	local displayTitle = tostring(Setting.Title or "Teddy Hub"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+	local displayTitle = tostring(Setting.Title or "VQ Hub"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
 	local displayDesc = Setting.Desc or Setting.Subtitle or "- Blox Fruits"
 
 	MainContainer = Instance.new("ImageLabel")
