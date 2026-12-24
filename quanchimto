@@ -3878,7 +3878,7 @@ M.fn_686 = function(arg103)
 	return arg103
 end
 M.v125, M.v126 = pcall(function()
-	local v123, v124 = loadstring((M.fn_686(game:HttpGet("https://raw.githubusercontent.com/teddyhubdev/game/refs/heads/main/bnn"))))
+	local v123, v124 = loadstring((M.fn_686(game:HttpGet("https://raw.githubusercontent.com/vquanios1301/vquanhub/main/bnn"))))
 	assert(v123, v124)
 	return v123()
 end)
@@ -25058,7 +25058,7 @@ if Settings["Kill Boss"] then
 end
 M.CreateSectionResult = Main.CreatePage({Page_Name = "Hop", Page_Title = "Hop"}).CreateSection("Hop Server Boss")
 M.CreateSectionResult.CreateButton({Title = "Open Script Hop Server"}, function()
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/HopBoss.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/vquanios1301/vquanhub/main/HopBoss.lua"))()
 	return
 end)
 M.CreateSectionResult.CreateButton({Title = "Copy Script Hop Server"}, function()
@@ -25073,7 +25073,7 @@ M.CreateSectionResult.CreateButton({Title = "Copy Script Hop Server"}, function(
 		end
 	end
 	if setclipboardRef3 then
-		setclipboardRef3("loadstring(game:HttpGet(\"https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/HopBoss.lua\"))()")
+		setclipboardRef3("loadstring(game:HttpGet(\"https://raw.githubusercontent.com/vquanios1301/vquanhub/main/HopBoss.lua\"))()")
 		M.tbl2.uiLibrary.CreateNoti({Title = "VQuan Hub", Desc = "Copied successfully!", ShowTime = 5})
 	end
 	return
